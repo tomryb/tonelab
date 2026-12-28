@@ -1,0 +1,55 @@
+{
+  "title": "Power Manager",
+  "eyebrow": "Power your setup safely",
+  "description": "Save power supply details, assign outputs, and distinguish missing data from incompatible or manually verified configurations.",
+  "supplyEyebrow": "Your power supplies",
+  "addSupply": "Add power supply",
+  "fields": {
+    "brand": "Brand",
+    "model": "Model",
+    "voltage": "Voltage (V)",
+    "current": "Max. current (mA)",
+    "currentType": "Current type",
+    "polarity": "Polarity",
+    "isolated": "Isolated output",
+    "notes": "Manufacturer notes"
+  },
+  "unknown": "Unknown",
+  "polarity": {
+    "centerNegative": "Center negative",
+    "centerPositive": "Center positive"
+  },
+  "outputNumber": "Output {{number}}",
+  "removeOutput": "Remove output {{number}}",
+  "addOutput": "Add output",
+  "saving": "Saving...",
+  "saveSupply": "Save power supply",
+  "loading": "Loading power supplies...",
+  "loadError": "Power data could not be loaded.",
+  "emptySupplies": "No power supplies saved",
+  "emptySuppliesDescription": "Add your first power supply and its outputs before assigning devices to specific power sources.",
+  "isolated": "Isolated",
+  "notIsolated": "Not isolated",
+  "selectGear": "Select gear from GearBook",
+  "selectGearForOutput": "Select gear for output {{number}}",
+  "assign": "Assign",
+  "removeAssignment": "Remove assignment for {{device}}",
+  "status": {
+    "compatible": {
+      "title": "Requirements match",
+      "message": "The saved electrical parameters match this isolated output."
+    },
+    "incompatible": {
+      "title": "Incompatible",
+      "message": "At least one voltage, current, current-type, or polarity value does not match."
+    },
+    "insufficient-data": {
+      "title": "Insufficient data",
+      "message": "Confirm missing parameters in manufacturer documentation. ToneLab does not guess values."
+    },
+    "verify-manually": {
+      "title": "Manual verification required",
+      "message": "Parameters match, but this output is not isolated. Check the manufacturer's daisy-chain rules."
+    }
+  }
+}

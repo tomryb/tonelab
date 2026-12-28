@@ -1,0 +1,57 @@
+{
+  "eyebrow": "Create your tone",
+  "title": "Tone Recipes",
+  "description": "Choose a tonal character, check it against GearBook, and save a repeatable starting point for experimentation.",
+  "filters": {
+    "character": "Tone character",
+    "allCharacters": "All characters",
+    "ownedOnly": "Only recipes I can build with my gear"
+  },
+  "loading": "Loading recipes...",
+  "loadError": "Tone recipes could not be loaded.",
+  "emptyResults": "No recipes match these filters.",
+  "customRecipe": "Custom recipe",
+  "openCharacter": "Open character",
+  "matchLabel": "Gear match: {{value}} percent",
+  "step": {
+    "number": "Step {{number}}",
+    "remove": "Remove step {{number}}",
+    "add": "Add step",
+    "missing": "No matching effect in GearBook",
+    "alternatives": "Alternatives: {{types}}",
+    "alternativeUsed": "Available alternative used: {{type}}",
+    "experiment": "A starting point for further experimentation."
+  },
+  "create": {
+    "eyebrow": "Your own tone",
+    "title": "Save a recipe"
+  },
+  "fields": {
+    "name": "Name",
+    "goal": "Tone goal",
+    "genre": "Genre",
+    "character": "Character",
+    "description": "Description",
+    "effectType": "Effect type",
+    "explanation": "Explanation and guidance"
+  },
+  "saving": "Saving...",
+  "save": "Save recipe",
+  "startingPoint": "Values and order are a starting point. Tone depends on the whole signal chain, so audition every change.",
+  "publish": "Share with community",
+  "assistant": {
+    "eyebrow": "Tone Intelligence",
+    "title": "Describe the sound you want",
+    "description": "The assistant matches saved recipes to your description, GearBook, explicit rules, and your earlier ratings.",
+    "promptLabel": "Desired tone description",
+    "placeholder": "e.g. warm blues overdrive with a dynamic response...",
+    "analyzing": "Analyzing...",
+    "analyze": "Find a setup",
+    "error": "Recommendations could not be prepared.",
+    "match": "Gear match: {{value}}%",
+    "missing": "Missing elements: {{effects}}",
+    "helpful": "Helpful recommendation",
+    "notHelpful": "Unhelpful recommendation",
+    "disclaimer": "A starting point based on saved data and explicit rules. Verify the final sound by listening."
+  }
+}

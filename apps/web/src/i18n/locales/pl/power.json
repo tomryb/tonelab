@@ -1,0 +1,55 @@
+{
+  "title": "Menedżer zasilania",
+  "eyebrow": "Bezpiecznie podłącz swój zestaw",
+  "description": "Zapisuj parametry zasilaczy, przypisuj wyjścia i sprawdzaj, których danych brakuje oraz gdzie występuje niezgodność.",
+  "supplyEyebrow": "Twoje zasilacze",
+  "addSupply": "Dodaj zasilacz",
+  "fields": {
+    "brand": "Producent",
+    "model": "Model",
+    "voltage": "Napięcie (V)",
+    "current": "Maks. prąd (mA)",
+    "currentType": "Rodzaj zasilania",
+    "polarity": "Polaryzacja",
+    "isolated": "Wyjście izolowane",
+    "notes": "Uwagi producenta"
+  },
+  "unknown": "Brak danych",
+  "polarity": {
+    "centerNegative": "Minus w środku",
+    "centerPositive": "Plus w środku"
+  },
+  "outputNumber": "Wyjście {{number}}",
+  "removeOutput": "Usuń wyjście {{number}}",
+  "addOutput": "Dodaj wyjście",
+  "saving": "Zapisywanie...",
+  "saveSupply": "Zapisz zasilacz",
+  "loading": "Ładowanie zasilaczy...",
+  "loadError": "Nie udało się pobrać danych zasilania.",
+  "emptySupplies": "Nie zapisano zasilaczy",
+  "emptySuppliesDescription": "Dodaj pierwszy zasilacz i jego wyjścia, aby przypisywać efekty do konkretnych źródeł zasilania.",
+  "isolated": "Izolowane",
+  "notIsolated": "Niezizolowane",
+  "selectGear": "Wybierz sprzęt z GearBook",
+  "selectGearForOutput": "Wybierz sprzęt dla wyjścia {{number}}",
+  "assign": "Przypisz",
+  "removeAssignment": "Usuń przypisanie {{device}}",
+  "status": {
+    "compatible": {
+      "title": "Parametry zgodne",
+      "message": "Zapisane parametry elektryczne pasują do izolowanego wyjścia."
+    },
+    "incompatible": {
+      "title": "Niezgodność",
+      "message": "Co najmniej jedno pole napięcia, prądu, rodzaju zasilania lub polaryzacji nie pasuje."
+    },
+    "insufficient-data": {
+      "title": "Brak wystarczających danych",
+      "message": "Potwierdź brakujące parametry w dokumentacji producenta. ToneLab nie zgaduje wartości."
+    },
+    "verify-manually": {
+      "title": "Wymagana weryfikacja",
+      "message": "Parametry pasują, ale wyjście nie jest izolowane. Sprawdź zasady daisy chain u producenta."
+    }
+  }
+}

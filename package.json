@@ -1,0 +1,65 @@
+{
+  "name": "tonelab",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n web,api -c cyan,magenta \"npm run dev --workspace=@tonelab/web\" \"npm run dev --workspace=@tonelab/api\"",
+    "dev:kill-ports": "node scripts/kill-ports.mjs",
+    "clean": "node scripts/clean.mjs",
+    "build": "npm run build --workspace=@tonelab/web && npm run build --workspace=@tonelab/api",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "test": "npm run test --workspaces --if-present",
+    "test:coverage": "npm run test:coverage --workspaces --if-present",
+    "storybook": "npm run storybook --workspace=@tonelab/web",
+    "storybook:build": "npm run storybook:build --workspace=@tonelab/web",
+    "test:e2e": "playwright test -c apps/web/playwright.config.ts",
+    "deps:check": "ncu --packageFile package.json && ncu --packageFile apps/web/package.json --reject @tonelab/shared && ncu --packageFile apps/api/package.json --reject @tonelab/shared && ncu --packageFile packages/shared/package.json",
+    "deps:check:web": "ncu --packageFile apps/web/package.json --reject @tonelab/shared",
+    "deps:check:api": "ncu --packageFile apps/api/package.json --reject @tonelab/shared",
+    "deps:check:shared": "ncu --packageFile packages/shared/package.json",
+    "deps:update": "ncu --packageFile package.json -u && ncu --packageFile apps/web/package.json --reject @tonelab/shared -u && ncu --packageFile apps/api/package.json --reject @tonelab/shared -u && ncu --packageFile packages/shared/package.json -u && npm install",
+    "deps:update:web": "ncu --packageFile apps/web/package.json --reject @tonelab/shared -u && npm install",
+    "deps:update:api": "ncu --packageFile apps/api/package.json --reject @tonelab/shared -u && npm install",
+    "deps:update:shared": "ncu --packageFile packages/shared/package.json -u && npm install",
+    "db:generate": "npm run db:generate --workspace=@tonelab/api",
+    "db:migrate": "npm run db:migrate --workspace=@tonelab/api",
+    "db:seed": "npm run db:seed --workspace=@tonelab/api",
+    "ports:kill": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\\scripts\\kill-project-ports.ps1",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@biomejs/biome": "2.3.8",
+    "@playwright/test": "^1.66.1",
+    "@types/bcryptjs": "^2.4.6",
+    "concurrently": "9.2.5",
+    "husky": "9.1.7",
+    "lint-staged": "16.2.7",
+    "npm-check-updates": "^23.1.1",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx,json,jsonc}": [
+      "biome check --write"
+    ]
+  },
+  "overrides": {
+    "esbuild": "0.28.2",
+    "tar": "8.2.3"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.1",
+    "@fontsource-variable/jetbrains-mono": "^6.0.1",
+    "@fontsource-variable/space-grotesk": "^6.0.1",
+    "bcryptjs": "^3.0.3",
+    "motion-dom": "^12.23.23",
+    "motion-utils": "^12.23.6"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Ustawienia",
+  "description": "Dostosuj sposób działania ToneLab na tym urządzeniu.",
+  "language": {
+    "title": "Język interfejsu",
+    "description": "Wybór zostanie zapamiętany w tej przeglądarce i zastosowany przy następnym uruchomieniu.",
+    "label": "Język aplikacji",
+    "names": {
+      "pl": "Polski",
+      "en": "English"
+    }
+  },
+  "theme": {
+    "title": "Motyw",
+    "description": "Wybierz jasny lub ciemny wygląd. Motyw systemowy będzie obserwował ustawienia urządzenia.",
+    "label": "Motyw aplikacji",
+    "names": {
+      "system": "Motyw systemowy",
+      "dark": "Ciemny",
+      "light": "Jasny"
+    }
+  },
+  "auth": {
+    "account": "Konto",
+    "login": "Zaloguj się",
+    "signup": "Utwórz konto",
+    "displayName": "Publiczna nazwa",
+    "email": "Email",
+    "password": "Hasło",
+    "error": "Nie udało się połączyć konta lub dane logowania są nieprawidłowe.",
+    "submitLogin": "Zaloguj",
+    "submitSignup": "Zarejestruj",
+    "switchSignup": "Utwórz konto",
+    "switchLogin": "Mam już konto",
+    "logout": "Wyloguj"
+  }
+}

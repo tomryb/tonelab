@@ -1,0 +1,110 @@
+{
+  "app": {
+    "name": "ToneLab",
+    "tagline": "Poznaj swój sprzęt. Zbuduj zestaw. Stwórz swoje brzmienie."
+  },
+  "navigation": {
+    "primary": "Nawigacja główna",
+    "dashboard": "Pulpit",
+    "gearDatabase": "Baza sprzętu",
+    "myGear": "Mój sprzęt",
+    "pedalboards": "Pedalboardy",
+    "toneRecipes": "Receptury brzmienia",
+    "presets": "Presety",
+    "powerManager": "Menedżer zasilania",
+    "community": "Społeczność",
+    "settings": "Ustawienia",
+    "close": "Zamknij nawigację",
+    "open": "Otwórz nawigację"
+  },
+  "accessibility": {
+    "skipToContent": "Przejdź do treści",
+    "search": "Szukaj w ToneLab",
+    "notifications": "Powiadomienia",
+    "profileMenu": "Otwórz menu profilu",
+    "workspaceSummary": "Podsumowanie przestrzeni roboczej",
+    "openItem": "Otwórz {{name}}"
+  },
+  "search": {
+    "placeholder": "Szukaj sprzętu, efektów i receptur..."
+  },
+  "profile": {
+    "name": "Odkrywca brzmień",
+    "workspace": "Lokalna przestrzeń"
+  },
+  "actions": {
+    "addGear": "Dodaj sprzęt",
+    "viewAll": "Zobacz wszystkie",
+    "buildToneRecipe": "Zbuduj recepturę brzmienia"
+  },
+  "dashboard": {
+    "eyebrow": "Twoja przestrzeń brzmienia",
+    "title": "Witaj ponownie, gitarzysto.",
+    "description": "Wszystko, czego potrzebujesz, aby odkrywać, budować i kształtować swój dźwięk.",
+    "stats": {
+      "ownedGear": {
+        "label": "Posiadany sprzęt",
+        "change": "W Twojej kolekcji"
+      },
+      "pedalboards": {
+        "label": "Pedalboardy",
+        "change": "Zapisane konfiguracje"
+      },
+      "toneRecipes": {
+        "label": "Receptury brzmienia",
+        "change": "Przygotowane receptury"
+      },
+      "powerChecks": {
+        "label": "Kontrole zasilania",
+        "change": "Zapisane zasilacze"
+      }
+    },
+    "hero": {
+      "eyebrow": "Stwórz kolejne brzmienie",
+      "title": "Twój sprzęt ma własne brzmienie. Znajdźmy je.",
+      "description": "Wybierz brzmienie, które lubisz, a ToneLab zamieni sprzęt z Twojej kolekcji w praktyczny i powtarzalny punkt wyjścia.",
+      "signalReady": "Sygnał gotowy"
+    },
+    "recentBoards": {
+      "eyebrow": "Twoje zestawy",
+      "title": "Ostatnie pedalboardy",
+      "pedals": "{{count}} efektów",
+      "noDescription": "Konfiguracja bez opisu",
+      "classicRock": {
+        "name": "Klasyczny rock",
+        "description": "Ciepły crunch i dynamiczne solo",
+        "updated": "Edytowano 2 godziny temu"
+      },
+      "ambientSkies": {
+        "name": "Otoczenie z nieba",
+        "description": "Warstwowe pogłosy i przestrzenne delaye",
+        "updated": "Edytowano wczoraj"
+      },
+      "fuzzExperiments": {
+        "name": "Eksperymenty z Fuzzem",
+        "description": "Vintage'owe tekstury i modulacja",
+        "updated": "Edytowano 3 dni temu"
+      }
+    },
+    "recipes": {
+      "eyebrow": "Dopasowane do Twojego sprzętu",
+      "title": "Dopasowania receptur brzmienia",
+      "midnightClean": {
+        "name": "Czyste brzmienie o północy",
+        "detail": "Dzwonne brzmienie · Delay · Pogłos"
+      },
+      "vintageBreakup": {
+        "name": "Vintage'owe przesterowanie",
+        "detail": "Blues · Overdrive"
+      },
+      "psychedelicFuzz": {
+        "name": "Psychodeliczny Fuzz",
+        "detail": "Fuzz · Phaser · Delay"
+      },
+      "powerWarning": {
+        "title": "Jeden zestaw wymaga sprawdzenia.",
+        "description": "Dodaj dane napięcia dla boutique'owego delayu."
+      }
+    }
+  }
+}

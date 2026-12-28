@@ -1,0 +1,110 @@
+{
+  "app": {
+    "name": "ToneLab",
+    "tagline": "Know your gear. Build your setup. Create your tone."
+  },
+  "navigation": {
+    "primary": "Primary navigation",
+    "dashboard": "Dashboard",
+    "gearDatabase": "Gear Database",
+    "myGear": "My Gear",
+    "pedalboards": "Pedalboards",
+    "toneRecipes": "Tone Recipes",
+    "presets": "Presets",
+    "powerManager": "Power Manager",
+    "community": "Community",
+    "settings": "Settings",
+    "close": "Close navigation",
+    "open": "Open navigation"
+  },
+  "accessibility": {
+    "skipToContent": "Skip to content",
+    "search": "Search ToneLab",
+    "notifications": "Notifications",
+    "profileMenu": "Open profile menu",
+    "workspaceSummary": "Workspace summary",
+    "openItem": "Open {{name}}"
+  },
+  "search": {
+    "placeholder": "Search gear, pedals, recipes..."
+  },
+  "profile": {
+    "name": "Tone Explorer",
+    "workspace": "Local workspace"
+  },
+  "actions": {
+    "addGear": "Add gear",
+    "viewAll": "View all",
+    "buildToneRecipe": "Build a tone recipe"
+  },
+  "dashboard": {
+    "eyebrow": "Your tone workspace",
+    "title": "Welcome back, guitarist.",
+    "description": "Everything you need to explore, build, and shape your sound.",
+    "stats": {
+      "ownedGear": {
+        "label": "Owned gear",
+        "change": "In your collection"
+      },
+      "pedalboards": {
+        "label": "Pedalboards",
+        "change": "Saved configurations"
+      },
+      "toneRecipes": {
+        "label": "Tone recipes",
+        "change": "Prepared recipes"
+      },
+      "powerChecks": {
+        "label": "Power checks",
+        "change": "Saved power supplies"
+      }
+    },
+    "hero": {
+      "eyebrow": "Create your next sound",
+      "title": "Your gear has a tone. Let's find it.",
+      "description": "Choose a sound you love and ToneLab will turn the gear you own into a practical, repeatable starting point.",
+      "signalReady": "Signal ready"
+    },
+    "recentBoards": {
+      "eyebrow": "Your setups",
+      "title": "Recent pedalboards",
+      "pedals": "{{count}} pedals",
+      "noDescription": "Configuration without a description",
+      "classicRock": {
+        "name": "Classic Rock",
+        "description": "Warm crunch, touch-sensitive lead",
+        "updated": "Edited 2 hours ago"
+      },
+      "ambientSkies": {
+        "name": "Ambient Skies",
+        "description": "Layered reverb and spacious delay",
+        "updated": "Edited yesterday"
+      },
+      "fuzzExperiments": {
+        "name": "Fuzz Experiments",
+        "description": "Vintage textures and modulation",
+        "updated": "Edited 3 days ago"
+      }
+    },
+    "recipes": {
+      "eyebrow": "Matched to your gear",
+      "title": "Tone recipe matches",
+      "midnightClean": {
+        "name": "Midnight Clean",
+        "detail": "Chime · Delay · Reverb"
+      },
+      "vintageBreakup": {
+        "name": "Vintage Breakup",
+        "detail": "Blues · Overdrive"
+      },
+      "psychedelicFuzz": {
+        "name": "Psychedelic Fuzz",
+        "detail": "Fuzz · Phaser · Delay"
+      },
+      "powerWarning": {
+        "title": "One setup needs a check.",
+        "description": "Add voltage data for your boutique delay."
+      }
+    }
+  }
+}

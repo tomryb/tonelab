@@ -1,0 +1,31 @@
+{
+  "eyebrow": "Tone Community",
+  "title": "Discover and share tone",
+  "description": "Browse public recipes, presets, and pedalboards built around concrete gear.",
+  "loading": "Loading community...",
+  "loadError": "Community content could not be loaded.",
+  "recipes": "Tone recipes",
+  "presets": "Presets",
+  "boards": "Pedalboards",
+  "empty": "No shared content of this type yet.",
+  "anonymous": "ToneLab user",
+  "descriptionMissing": "No description.",
+  "rate": "Rate {{value}} out of 5",
+  "favorite": "Add to favorites",
+  "comment": "Comment",
+  "commentOn": "Comment on",
+  "commentLabel": "Comment",
+  "publishComment": "Publish comment",
+  "profile": {
+    "eyebrow": "Tone Community",
+    "title": "Community profile",
+    "description": "This information may appear next to recipes, presets, and pedalboards you share.",
+    "displayName": "Display name",
+    "location": "Location",
+    "website": "Website",
+    "bio": "Short bio",
+    "public": "Public profile",
+    "saving": "Saving...",
+    "save": "Save profile"
+  }
+}

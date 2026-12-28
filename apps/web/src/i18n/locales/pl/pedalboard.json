@@ -1,0 +1,33 @@
+{
+  "title": "Pedalboardy",
+  "builderTitle": "Kreator pedalboardu",
+  "eyebrow": "Zbuduj swój zestaw",
+  "description": "Układaj posiadane efekty w kolejności sygnału i zapisuj ustawienia dla każdej konfiguracji.",
+  "yourBoards": "Twoje konfiguracje",
+  "itemsCount": "{{count}} efektów",
+  "fields": {
+    "name": "Nazwa pedalboardu",
+    "namePlaceholder": "np. Classic Rock",
+    "description": "Opis zastosowania"
+  },
+  "creating": "Tworzenie...",
+  "createBoard": "Utwórz pedalboard",
+  "loading": "Ładowanie pedalboardów...",
+  "loadError": "Nie udało się pobrać konfiguracji.",
+  "empty": {
+    "title": "Utwórz pierwszą konfigurację",
+    "description": "Nazwij nowy pedalboard, a następnie dodawaj do niego efekty ze swojego GearBook."
+  },
+  "signalChain": "Tor sygnałowy",
+  "input": "Wejście sygnału",
+  "output": "Wyjście sygnału",
+  "selectGear": "Wybierz efekt z GearBook",
+  "selectGearPlaceholder": "Wybierz sprzęt do dodania",
+  "addEffect": "Dodaj efekt",
+  "noOwnedGear": "Twój GearBook jest pusty.",
+  "addOwnedGear": "Dodaj sprzęt",
+  "controlValue": "Ustawienie {{control}} dla {{device}}",
+  "moveUp": "Przesuń {{name}} w górę",
+  "moveDown": "Przesuń {{name}} w dół",
+  "publish": "Udostępnij społeczności"
+}

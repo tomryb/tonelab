@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="ToneLab">
+  <rect width="48" height="48" rx="10" fill="#0f172a"/>
+  <path d="M24 3C12.5 3 5 6.2 5 13.5c0 11.8 11.4 25.2 19 33.5 7.6-8.3 19-21.7 19-33.5C43 6.2 35.5 3 24 3Z" fill="#6366f1"/>
+  <path d="M24 4.5C13.5 4.5 7 7 7 14c0 10.5 10 23 17 31 7-8 17-20.5 17-31C41 7 34.5 4.5 24 4.5Z" fill="#06b6d4"/>
+  <g fill="#f8fafc">
+    <rect x="10" y="15" width="3" height="14" rx="1.5"/>
+    <rect x="15" y="19" width="3" height="8" rx="1.5"/>
+    <rect x="20" y="12" width="3" height="17" rx="1.5"/>
+    <rect x="25" y="18" width="3" height="8" rx="1.5"/>
+    <rect x="30" y="17" width="3" height="9" rx="1.5"/>
+    <rect x="35" y="15" width="3" height="12" rx="1.5"/>
+  </g>
+</svg>

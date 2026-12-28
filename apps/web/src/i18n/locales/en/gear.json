@@ -1,0 +1,48 @@
+{
+  "title": "My Gear",
+  "databaseTitle": "Global Gear Database",
+  "catalogEyebrow": "Know your gear",
+  "catalogDescription": "Browse models, inspect specifications, and add devices to your collection.",
+  "collectionEyebrow": "Your private collection",
+  "collectionDescription": "Your device instance data is stored separately from the global model specification.",
+  "filtersLabel": "Gear catalog filters",
+  "searchLabel": "Search the gear database",
+  "searchPlaceholder": "Search by brand, model, or effect type...",
+  "categoryLabel": "Category",
+  "allCategories": "All categories",
+  "resultCount": "Devices found: {{count}}",
+  "loading": "Loading gear...",
+  "loadError": "The gear catalog could not be loaded. Check the API connection and try again.",
+  "loadCollectionError": "Your collection could not be loaded.",
+  "emptyResults": "No devices match these filters.",
+  "descriptionMissing": "This model does not have a description yet.",
+  "addToCollection": "Add to collection",
+  "adding": "Adding...",
+  "added": "Added to collection",
+  "verification": {
+    "verified": "Manufacturer data",
+    "community": "Community data",
+    "unverified": "Needs verification"
+  },
+  "fields": {
+    "nickname": "Custom name",
+    "condition": "Device condition",
+    "purchaseDate": "Purchase date",
+    "purchasePrice": "Purchase price",
+    "currency": "Currency",
+    "note": "Private note"
+  },
+  "addModal": {
+    "title": "Add to GearBook:",
+    "description": "This information belongs only to your device instance and does not change the global model specification."
+  },
+  "actions": {
+    "cancel": "Cancel",
+    "remove": "Remove {{name}} from collection"
+  },
+  "emptyCollection": {
+    "title": "Your collection is empty",
+    "description": "Find your first model in the gear database and add details about the device you own.",
+    "action": "Browse the gear database"
+  }
+}

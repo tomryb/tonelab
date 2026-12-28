@@ -1,0 +1,57 @@
+{
+  "eyebrow": "Stwórz swoje brzmienie",
+  "title": "Receptury brzmienia",
+  "description": "Wybierz charakter brzmienia, sprawdź dopasowanie do GearBook i zachowaj powtarzalny punkt wyjścia do eksperymentów.",
+  "filters": {
+    "character": "Charakter brzmienia",
+    "allCharacters": "Wszystkie charaktery",
+    "ownedOnly": "Tylko możliwe do zbudowania z mojego sprzętu"
+  },
+  "loading": "Ładowanie receptur...",
+  "loadError": "Nie udało się pobrać receptur brzmienia.",
+  "emptyResults": "Brak receptur pasujących do filtrów.",
+  "customRecipe": "Własna receptura",
+  "openCharacter": "Dowolny charakter",
+  "matchLabel": "Dopasowanie do sprzętu: {{value}} procent",
+  "step": {
+    "number": "Krok {{number}}",
+    "remove": "Usuń krok {{number}}",
+    "add": "Dodaj krok",
+    "missing": "Brak pasującego efektu w GearBook",
+    "alternatives": "Alternatywy: {{types}}",
+    "alternativeUsed": "Użyto dostępnej alternatywy: {{type}}",
+    "experiment": "Punkt startowy do dalszych eksperymentów."
+  },
+  "create": {
+    "eyebrow": "Własne brzmienie",
+    "title": "Zapisz recepturę"
+  },
+  "fields": {
+    "name": "Nazwa",
+    "goal": "Cel brzmienia",
+    "genre": "Gatunek",
+    "character": "Charakter",
+    "description": "Opis",
+    "effectType": "Typ efektu",
+    "explanation": "Uzasadnienie i wskazówki"
+  },
+  "saving": "Zapisywanie...",
+  "save": "Zapisz recepturę",
+  "startingPoint": "Wartości i kolejność są punktem wyjścia. Brzmienie zależy od całego toru i należy odsłuchać każdą zmianę.",
+  "publish": "Udostępnij społeczności",
+  "assistant": {
+    "eyebrow": "Tone Intelligence",
+    "title": "Opisz, jak chcesz brzmieć",
+    "description": "Asystent dopasowuje zapisane receptury do opisu, GearBook, jawnych reguł i Twoich wcześniejszych ocen.",
+    "promptLabel": "Opis poszukiwanego brzmienia",
+    "placeholder": "Np. ciepły bluesowy overdrive z dynamiczną odpowiedzią...",
+    "analyzing": "Analizowanie...",
+    "analyze": "Znajdź konfigurację",
+    "error": "Nie udało się przygotować rekomendacji.",
+    "match": "Dopasowanie sprzętu: {{value}}%",
+    "missing": "Brakujące elementy: {{effects}}",
+    "helpful": "Rekomendacja pomocna",
+    "notHelpful": "Rekomendacja niepomocna",
+    "disclaimer": "Punkt startowy oparty na zapisanych danych i jawnych regułach. Ostateczny dźwięk trzeba sprawdzić odsłuchem."
+  }
+}

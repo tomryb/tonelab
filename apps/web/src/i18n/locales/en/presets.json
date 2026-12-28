@@ -1,0 +1,31 @@
+{
+  "eyebrow": "Save your settings",
+  "title": "Preset Library",
+  "description": "Store repeatable settings for specific models separately from recipes for a complete tone.",
+  "search": "Search presets",
+  "searchPlaceholder": "Search by name, genre, or character...",
+  "loading": "Loading presets...",
+  "loadError": "The preset library could not be loaded.",
+  "emptyResults": "No presets match your search.",
+  "editorial": "Editorial",
+  "private": "Private",
+  "unknownAuthor": "Unknown author",
+  "descriptionMissing": "This preset does not have a description yet.",
+  "available": "All required models are in your GearBook",
+  "partlyAvailable": "In GearBook: {{available}} of {{total}} required models",
+  "create": {
+    "eyebrow": "Your own setting",
+    "title": "Save a preset"
+  },
+  "fields": {
+    "name": "Preset name",
+    "genre": "Genre",
+    "character": "Character",
+    "description": "Description and use",
+    "device": "GearBook device"
+  },
+  "selectDevice": "Choose an owned model",
+  "saving": "Saving...",
+  "save": "Save preset",
+  "publish": "Share with community"
+}

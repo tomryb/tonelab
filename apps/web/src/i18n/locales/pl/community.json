@@ -1,0 +1,31 @@
+{
+  "eyebrow": "Tone Community",
+  "title": "Odkrywaj i dziel się brzmieniem",
+  "description": "Przeglądaj publiczne receptury, presety i pedalboardy stworzone z konkretnym sprzetem.",
+  "loading": "Ładowanie społeczności...",
+  "loadError": "Nie udało się pobrać treści społeczności.",
+  "recipes": "Receptury brzmienia",
+  "presets": "Presety",
+  "boards": "Pedalboardy",
+  "empty": "Nie ma jeszcze udostępnionych treści tego typu.",
+  "anonymous": "Użytkownik ToneLab",
+  "descriptionMissing": "Brak opisu.",
+  "rate": "Oceń na {{value}} z 5",
+  "favorite": "Dodaj do ulubionych",
+  "comment": "Skomentuj",
+  "commentOn": "Komentarz do",
+  "commentLabel": "Komentarz",
+  "publishComment": "Opublikuj komentarz",
+  "profile": {
+    "eyebrow": "Tone Community",
+    "title": "Profil społeczności",
+    "description": "Te dane mogą być widoczne przy udostępnionych recepturach, presetach i pedalboardach.",
+    "displayName": "Nazwa wyświetlana",
+    "location": "Lokalizacja",
+    "website": "Strona internetowa",
+    "bio": "Krótki opis",
+    "public": "Profil publiczny",
+    "saving": "Zapisywanie...",
+    "save": "Zapisz profil"
+  }
+}

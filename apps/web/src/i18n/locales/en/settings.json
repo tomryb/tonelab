@@ -1,0 +1,37 @@
+{
+  "title": "Settings",
+  "description": "Customize how ToneLab works on this device.",
+  "language": {
+    "title": "Interface language",
+    "description": "Your choice is saved in this browser and used the next time you open ToneLab.",
+    "label": "Application language",
+    "names": {
+      "pl": "Polski",
+      "en": "English"
+    }
+  },
+  "theme": {
+    "title": "Theme",
+    "description": "Choose a light or dark appearance. The system theme follows your device preference.",
+    "label": "Application theme",
+    "names": {
+      "system": "System theme",
+      "dark": "Dark",
+      "light": "Light"
+    }
+  },
+  "auth": {
+    "account": "Account",
+    "login": "Sign in",
+    "signup": "Create account",
+    "displayName": "Public name",
+    "email": "Email",
+    "password": "Password",
+    "error": "The account could not be connected or the credentials are invalid.",
+    "submitLogin": "Sign in",
+    "submitSignup": "Create account",
+    "switchSignup": "Create account",
+    "switchLogin": "I already have an account",
+    "logout": "Sign out"
+  }
+}

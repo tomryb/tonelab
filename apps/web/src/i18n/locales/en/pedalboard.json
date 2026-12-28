@@ -1,0 +1,33 @@
+{
+  "title": "Pedalboards",
+  "builderTitle": "Pedalboard Builder",
+  "eyebrow": "Build your setup",
+  "description": "Arrange owned effects in signal order and save control settings for each configuration.",
+  "yourBoards": "Your configurations",
+  "itemsCount": "{{count}} effects",
+  "fields": {
+    "name": "Pedalboard name",
+    "namePlaceholder": "e.g. Classic Rock",
+    "description": "Purpose description"
+  },
+  "creating": "Creating...",
+  "createBoard": "Create pedalboard",
+  "loading": "Loading pedalboards...",
+  "loadError": "Pedalboards could not be loaded.",
+  "empty": {
+    "title": "Create your first configuration",
+    "description": "Name a new pedalboard, then add effects from your GearBook."
+  },
+  "signalChain": "Signal chain",
+  "input": "Signal input",
+  "output": "Signal output",
+  "selectGear": "Select an effect from GearBook",
+  "selectGearPlaceholder": "Choose gear to add",
+  "addEffect": "Add effect",
+  "noOwnedGear": "Your GearBook is empty.",
+  "addOwnedGear": "Add gear",
+  "controlValue": "{{control}} setting for {{device}}",
+  "moveUp": "Move {{name}} up",
+  "moveDown": "Move {{name}} down",
+  "publish": "Share with community"
+}

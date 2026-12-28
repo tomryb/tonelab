@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:17
+    container_name: tonelab-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: tonelab
+      POSTGRES_PASSWORD: local_dev_password
+      POSTGRES_DB: tonelab
+    ports:
+      - "5432:5432"
+    volumes:
+      - tonelab_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tonelab -d tonelab"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  tonelab_data:

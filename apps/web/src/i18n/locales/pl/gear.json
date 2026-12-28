@@ -1,0 +1,48 @@
+{
+  "title": "Mój sprzęt",
+  "databaseTitle": "Globalna baza sprzętu",
+  "catalogEyebrow": "Poznaj swój sprzęt",
+  "catalogDescription": "Przeglądaj modele, sprawdzaj parametry i dodawaj urządzenia do swojej kolekcji.",
+  "collectionEyebrow": "Twoja prywatna kolekcja",
+  "collectionDescription": "Dane posiadanego egzemplarza przechowujesz osobno od globalnej specyfikacji modelu.",
+  "filtersLabel": "Filtry katalogu sprzętu",
+  "searchLabel": "Szukaj w bazie sprzętu",
+  "searchPlaceholder": "Szukaj producenta, modelu lub typu efektu...",
+  "categoryLabel": "Kategoria",
+  "allCategories": "Wszystkie kategorie",
+  "resultCount": "Znaleziono urządzeń: {{count}}",
+  "loading": "Ładowanie sprzętu...",
+  "loadError": "Nie udało się pobrać katalogu sprzętu. Sprawdź połączenie z API i spróbuj ponownie.",
+  "loadCollectionError": "Nie udało się pobrać Twojej kolekcji.",
+  "emptyResults": "Brak urządzeń pasujących do filtrów.",
+  "descriptionMissing": "Opis modelu nie został jeszcze dodany.",
+  "addToCollection": "Dodaj do kolekcji",
+  "adding": "Dodawanie...",
+  "added": "Dodano do kolekcji",
+  "verification": {
+    "verified": "Dane producenta",
+    "community": "Dane społeczności",
+    "unverified": "Do weryfikacji"
+  },
+  "fields": {
+    "nickname": "Własna nazwa",
+    "condition": "Stan urządzenia",
+    "purchaseDate": "Data zakupu",
+    "purchasePrice": "Cena zakupu",
+    "currency": "Waluta",
+    "note": "Prywatna notatka"
+  },
+  "addModal": {
+    "title": "Dodaj do GearBook:",
+    "description": "Te informacje dotyczą tylko Twojego egzemplarza i nie zmieniają globalnej specyfikacji modelu."
+  },
+  "actions": {
+    "cancel": "Anuluj",
+    "remove": "Usuń {{name}} z kolekcji"
+  },
+  "emptyCollection": {
+    "title": "Twoja kolekcja jest pusta",
+    "description": "Znajdź pierwszy model w bazie sprzętu i dodaj informacje o posiadanym egzemplarzu.",
+    "action": "Przeglądaj bazę sprzętu"
+  }
+}

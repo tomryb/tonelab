@@ -1,0 +1,31 @@
+{
+  "eyebrow": "Zapisz ustawienia",
+  "title": "Biblioteka presetów",
+  "description": "Przechowuj powtarzalne ustawienia konkretnych modeli osobno od receptur całego brzmienia.",
+  "search": "Szukaj presetów",
+  "searchPlaceholder": "Szukaj nazwy, gatunku lub charakteru...",
+  "loading": "Ładowanie presetów...",
+  "loadError": "Nie udało się pobrać biblioteki presetów.",
+  "emptyResults": "Brak presetów pasujących do wyszukiwania.",
+  "editorial": "Redakcyjny",
+  "private": "Prywatny",
+  "unknownAuthor": "Nieznany autor",
+  "descriptionMissing": "Preset nie ma jeszcze opisu.",
+  "available": "Wszystkie wymagane modele są w Twoim GearBook",
+  "partlyAvailable": "W GearBook: {{available}} z {{total}} wymaganych modeli",
+  "create": {
+    "eyebrow": "Własne ustawienie",
+    "title": "Zapisz preset"
+  },
+  "fields": {
+    "name": "Nazwa presetu",
+    "genre": "Gatunek",
+    "character": "Charakter",
+    "description": "Opis i zastosowanie",
+    "device": "Urządzenie z GearBook"
+  },
+  "selectDevice": "Wybierz posiadany model",
+  "saving": "Zapisywanie...",
+  "save": "Zapisz preset",
+  "publish": "Udostępnij społeczności"
+}
