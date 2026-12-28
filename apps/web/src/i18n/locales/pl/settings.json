@@ -33,5 +33,15 @@
     "switchSignup": "Utwórz konto",
     "switchLogin": "Mam już konto",
     "logout": "Wyloguj"
+  },
+  "offline": {
+    "eyebrow": "Tryb offline",
+    "online": "Połączono",
+    "offline": "Praca offline",
+    "empty": "Brak oczekujących zmian.",
+    "queued_one": "{{count}} zmiana czeka na synchronizację.",
+    "queued_few": "{{count}} zmiany czekają na synchronizację.",
+    "queued_many": "{{count}} zmian czeka na synchronizację.",
+    "queued_other": "{{count}} zmiany czeka na synchronizację."
   }
 }

@@ -41,10 +41,38 @@ export async function queueOfflineMutation(
     transaction.onerror = () => reject(transaction.error);
   });
   database.close();
-  if ("serviceWorker" in navigator && navigator.serviceWorker.controller) {
-    navigator.serviceWorker.controller.postMessage({ type: "SYNC_MUTATIONS" });
-  }
+  await requestSync();
   return item.id;
+}
+
+async function requestSync() {
+  if (!("serviceWorker" in navigator)) return;
+  const registration = await navigator.serviceWorker.getRegistration();
+  if (!registration) return;
+  const syncManager = (
+    registration as ServiceWorkerRegistration & {
+      sync?: { register: (tag: string) => Promise<void> };
+    }
+  ).sync;
+  if (syncManager) {
+    await syncManager.register("tonelab-mutations").catch(() => undefined);
+  }
+  registration.active?.postMessage({ type: "SYNC_MUTATIONS" });
+}
+
+export function requestOfflineSync() {
+  return requestSync();
+}
+
+export async function clearOfflineMutations(): Promise<void> {
+  const database = await openDatabase();
+  await new Promise<void>((resolve, reject) => {
+    const transaction = database.transaction(storeName, "readwrite");
+    transaction.objectStore(storeName).clear();
+    transaction.oncomplete = () => resolve();
+    transaction.onerror = () => reject(transaction.error);
+  });
+  database.close();
 }
 
 export async function getOfflineMutationCount(): Promise<number> {

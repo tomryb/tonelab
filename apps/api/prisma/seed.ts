@@ -16,10 +16,15 @@ const prisma = new PrismaClient({
 });
 
 async function main() {
-  const localPasswordHash = await bcrypt.hash("local_dev_password", 12);
+  // Without SEED_LOCAL_USER_PASSWORD the seeded moderator cannot sign in with a password.
+  const seedPassword = process.env.SEED_LOCAL_USER_PASSWORD;
+  const localPasswordHash = seedPassword ? await bcrypt.hash(seedPassword, 12) : null;
   await prisma.user.upsert({
     where: { email: "local@tonelab.dev" },
-    update: { isModerator: true, passwordHash: localPasswordHash },
+    update: {
+      isModerator: true,
+      ...(localPasswordHash ? { passwordHash: localPasswordHash } : {}),
+    },
     create: {
       email: "local@tonelab.dev",
       displayName: "Tone Explorer",

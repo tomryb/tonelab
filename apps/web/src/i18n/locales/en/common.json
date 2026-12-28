@@ -69,41 +69,14 @@
       "eyebrow": "Your setups",
       "title": "Recent pedalboards",
       "pedals": "{{count}} pedals",
-      "noDescription": "Configuration without a description",
-      "classicRock": {
-        "name": "Classic Rock",
-        "description": "Warm crunch, touch-sensitive lead",
-        "updated": "Edited 2 hours ago"
-      },
-      "ambientSkies": {
-        "name": "Ambient Skies",
-        "description": "Layered reverb and spacious delay",
-        "updated": "Edited yesterday"
-      },
-      "fuzzExperiments": {
-        "name": "Fuzz Experiments",
-        "description": "Vintage textures and modulation",
-        "updated": "Edited 3 days ago"
-      }
+      "noDescription": "Configuration without a description"
     },
     "recipes": {
       "eyebrow": "Matched to your gear",
       "title": "Tone recipe matches",
-      "midnightClean": {
-        "name": "Midnight Clean",
-        "detail": "Chime · Delay · Reverb"
-      },
-      "vintageBreakup": {
-        "name": "Vintage Breakup",
-        "detail": "Blues · Overdrive"
-      },
-      "psychedelicFuzz": {
-        "name": "Psychedelic Fuzz",
-        "detail": "Fuzz · Phaser · Delay"
-      },
       "powerWarning": {
-        "title": "One setup needs a check.",
-        "description": "Add voltage data for your boutique delay."
+        "title": "Power needs a check.",
+        "description": "At least one assigned device has no voltage data."
       }
     }
   }

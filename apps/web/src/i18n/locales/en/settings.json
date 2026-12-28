@@ -33,5 +33,13 @@
     "switchSignup": "Create account",
     "switchLogin": "I already have an account",
     "logout": "Sign out"
+  },
+  "offline": {
+    "eyebrow": "Offline mode",
+    "online": "Connected",
+    "offline": "Working offline",
+    "empty": "No pending changes.",
+    "queued_one": "{{count}} change is waiting to sync.",
+    "queued_other": "{{count}} changes are waiting to sync."
   }
 }

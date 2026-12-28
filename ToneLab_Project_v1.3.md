@@ -830,7 +830,20 @@ React-Bootstrap.
 -   [ ] Rozdzielenie `power-manager.tsx` i pozostałych dużych komponentów na formularz, listę i panel statusów.
 -   [x] Rozszerzenie testów E2E WCAG o 9 głównych tras w jasnym i ciemnym motywie.
 -   [ ] Rozszerzenie testów integracyjnych o usuwanie sprzętu, współbieżny reorder i błędy mutacji społeczności.
--   [x] Podstawowa kolejka mutations w IndexedDB i retry/sync przez Service Worker — wymagane domknięcie: konflikt, TTL i testy end-to-end.
+-   [x] Podstawowa kolejka mutations w IndexedDB: odtwarzanie w kolejności zapisu, TTL 7 dni, limit prób, porzucanie trwale odrzuconych zmian (4xx) i czyszczenie przy wylogowaniu — wymagane domknięcie: klucze idempotencji i testy Service Workera.
+
+#### Przegląd kodu (CR) i poprawki
+
+-   [x] Domyślny sekret sesji odrzucany w produkcji; brak sesji w produkcji zwraca `401` zamiast `500`.
+-   [x] Seed nie tworzy już konta moderatora ze znanym hasłem (`SEED_LOCAL_USER_PASSWORD` opcjonalne).
+-   [x] Logowanie: limit prób, wyrównany czas odpowiedzi dla nieistniejącego konta, obsługa wyścigu przy rejestracji.
+-   [x] Formularz konta nie pokazuje błędu niezalogowanemu użytkownikowi; zmiana konta czyści cache RTK Query.
+-   [x] Kolejka offline: poprawna kolejność, porzucanie odrzuconych zmian, brak równoległych synchronizacji, rejestracja Background Sync, odświeżenie danych po synchronizacji.
+-   [x] Service Worker nie zapisuje w cache odpowiedzi błędnych.
+-   [x] Motyw: inicjalizacja przed pierwszym renderem (bez migotania) oraz naprawa nadpisywania zapisanego wyboru przy wejściu na ustawienia.
+-   [x] Miniatury sprzętu: naprawiony niezinterpolowany gradient, brak zduplikowanych ID.
+-   [x] Dashboard: ostrzeżenie zasilania dotyczy tylko przypisanych urządzeń bez danych; usunięte martwe teksty zastępcze.
+-   [x] Zależności przeniesione do właściwych workspace'ów; spójne wersje Framer Motion; job E2E w CI; artefakty Storybook/Playwright poza repozytorium.
 
 #### Kolejne kroki projektu
 
@@ -1325,8 +1338,8 @@ konkurencyjnej i wyników MVP.
 - buildy Next.js, Express i Storybook przechodzą;
 - Playwright/axe obejmuje 9 głównych tras w jasnym i ciemnym motywie;
 - migracja i seed PostgreSQL nie zostały uruchomione, ponieważ Docker Desktop nie był uruchomiony;
-- sesja stateless cookie została dodana w kodzie, ale `SESSION_SECRET` musi zostać ustawiony i tajny w produkcji;
-- kolejka IndexedDB i synchronizacja Service Worker zostały dodane, natomiast konflikty, TTL i pełna synchronizacja wymagają osobnego etapu danych i testów;
+- sesja stateless cookie została dodana w kodzie (bcrypt, limit prób logowania, wymagany unikalny `SESSION_SECRET` w produkcji); wylogowanie nie unieważnia skopiowanego tokenu przed wygaśnięciem — unieważnianie po stronie serwera jest kolejnym krokiem;
+- kolejka IndexedDB i synchronizacja Service Worker zostały dodane (kolejność, TTL, limit prób); pozostają klucze idempotencji dla powtarzanych POST, obsługa konfliktów po stronie UI i testy Service Workera;
 - podział `store/api.ts`, rozdzielenie dużych komponentów i integracyjne testy mutacji pozostają technicznym refaktorem w repo;
 - testy manualne czytnika ekranu i klawiatury oraz testy na fizycznych urządzeniach pozostają poza zakresem automatycznym.
 

@@ -12,3 +12,7 @@ apps/api/prisma/dev.db
 apps/api/generated/
 apps/api/src/generated/
 apps/web/storybook-static/
+apps/web/.storybook/storybook.lock
+test-results/
+playwright-report/
+blob-report/

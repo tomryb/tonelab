@@ -61,12 +61,10 @@ export function Dashboard() {
   const pedalboards = boardData?.data.slice(0, 3) ?? [];
   const recipes = recipeData?.data.slice(0, 3) ?? [];
   const powerNeedsCheck = (powerData?.data ?? []).some((supply) =>
-    supply.outputs.some(
-      (output) =>
-        output.assignments.length === 0 ||
-        output.assignments.some(
-          (assignment) => assignment.userGear.device.powerRequirement?.voltage == null,
-        ),
+    supply.outputs.some((output) =>
+      output.assignments.some(
+        (assignment) => assignment.userGear.device.powerRequirement?.voltage == null,
+      ),
     ),
   );
 

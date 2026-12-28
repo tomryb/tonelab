@@ -69,41 +69,14 @@
       "eyebrow": "Twoje zestawy",
       "title": "Ostatnie pedalboardy",
       "pedals": "{{count}} efektów",
-      "noDescription": "Konfiguracja bez opisu",
-      "classicRock": {
-        "name": "Klasyczny rock",
-        "description": "Ciepły crunch i dynamiczne solo",
-        "updated": "Edytowano 2 godziny temu"
-      },
-      "ambientSkies": {
-        "name": "Otoczenie z nieba",
-        "description": "Warstwowe pogłosy i przestrzenne delaye",
-        "updated": "Edytowano wczoraj"
-      },
-      "fuzzExperiments": {
-        "name": "Eksperymenty z Fuzzem",
-        "description": "Vintage'owe tekstury i modulacja",
-        "updated": "Edytowano 3 dni temu"
-      }
+      "noDescription": "Konfiguracja bez opisu"
     },
     "recipes": {
       "eyebrow": "Dopasowane do Twojego sprzętu",
       "title": "Dopasowania receptur brzmienia",
-      "midnightClean": {
-        "name": "Czyste brzmienie o północy",
-        "detail": "Dzwonne brzmienie · Delay · Pogłos"
-      },
-      "vintageBreakup": {
-        "name": "Vintage'owe przesterowanie",
-        "detail": "Blues · Overdrive"
-      },
-      "psychedelicFuzz": {
-        "name": "Psychodeliczny Fuzz",
-        "detail": "Fuzz · Phaser · Delay"
-      },
       "powerWarning": {
-        "title": "Jeden zestaw wymaga sprawdzenia.",
-        "description": "Dodaj dane napięcia dla boutique'owego delayu."
+        "title": "Zasilanie wymaga sprawdzenia.",
+        "description": "Co najmniej jedno przypisane urządzenie nie ma danych o napięciu."
       }
     }
   }

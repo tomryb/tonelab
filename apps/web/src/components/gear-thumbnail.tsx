@@ -6,6 +6,13 @@ interface GearThumbnailProps {
   imageUrl?: string | null;
 }
 
+const toneColors = {
+  purple: "#a855f7",
+  cyan: "#06b6d4",
+  green: "#10b981",
+  blue: "#6366f1",
+} as const;
+
 export function GearThumbnail({ name, effectType, imageUrl }: Readonly<GearThumbnailProps>) {
   if (imageUrl) {
     return (
@@ -29,21 +36,16 @@ export function GearThumbnail({ name, effectType, imageUrl }: Readonly<GearThumb
         : normalizedEffect.includes("power")
           ? "green"
           : "blue";
+  const glow = toneColors[tone];
 
   return (
     <svg
       className={`gear-thumbnail gear-thumbnail--${tone}`}
       viewBox="0 0 160 100"
-      role="img"
-      aria-label={name}
+      aria-hidden="true"
+      focusable="false"
     >
-      <defs>
-        <linearGradient id={`gear-${tone}`} x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#6366f1" />
-          <stop offset="1" stopColor="#06b6d4" />
-        </linearGradient>
-      </defs>
-      <rect x="18" y="12" width="124" height="76" rx="12" fill="url(#gear-${tone})" opacity=".18" />
+      <rect x="18" y="12" width="124" height="76" rx="12" fill={glow} opacity=".2" />
       <rect x="34" y="22" width="92" height="56" rx="8" fill="#1e293b" stroke="#64748b" />
       <circle cx="55" cy="50" r="9" fill="#f8fafc" />
       <circle cx="105" cy="50" r="9" fill="#f8fafc" />

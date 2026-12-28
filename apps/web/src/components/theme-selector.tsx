@@ -23,29 +23,24 @@ function resolveTheme(theme: ThemePreference): "dark" | "light" {
   return theme;
 }
 
+function applyTheme(theme: ThemePreference) {
+  const resolved = resolveTheme(theme);
+  document.documentElement.dataset.theme = resolved;
+  document.documentElement.style.colorScheme = resolved;
+}
+
 export function ThemeSelector() {
   const { t } = useTranslation("settings");
   const [theme, setTheme] = useState<ThemePreference>("system");
 
+  // Read only: the stored choice is already applied before first paint, so mounting must
+  // never write it back (that would overwrite the user's preference with the default).
   useEffect(() => {
-    const stored = getStoredTheme();
-    setTheme(stored);
+    setTheme(getStoredTheme());
   }, []);
 
   useEffect(() => {
-    const applyTheme = () => {
-      document.documentElement.dataset.theme = resolveTheme(theme);
-      document.documentElement.style.colorScheme = resolveTheme(theme);
-    };
-
-    applyTheme();
-    localStorage.setItem(themeStorageKey, theme);
-
-    if (theme !== "system") {
-      return;
-    }
-
-    if (typeof window.matchMedia !== "function") {
+    if (theme !== "system" || typeof window.matchMedia !== "function") {
       return;
     }
 
@@ -53,9 +48,16 @@ export function ThemeSelector() {
     if (typeof media.addEventListener !== "function") {
       return;
     }
-    media.addEventListener("change", applyTheme);
-    return () => media.removeEventListener("change", applyTheme);
+    const followSystem = () => applyTheme("system");
+    media.addEventListener("change", followSystem);
+    return () => media.removeEventListener("change", followSystem);
   }, [theme]);
+
+  const choose = (next: ThemePreference) => {
+    setTheme(next);
+    localStorage.setItem(themeStorageKey, next);
+    applyTheme(next);
+  };
 
   const Icon = theme === "light" ? SunMedium : MoonStar;
 
@@ -67,7 +69,7 @@ export function ThemeSelector() {
         <select
           id="interface-theme"
           value={theme}
-          onChange={(event) => setTheme(event.target.value as ThemePreference)}
+          onChange={(event) => choose(event.target.value as ThemePreference)}
         >
           <option value="system">{t("theme.names.system")}</option>
           <option value="dark">{t("theme.names.dark")}</option>

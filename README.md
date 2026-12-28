@@ -53,8 +53,23 @@ Available GearBook routes:
 - `/api/tone-assistant` - deterministic tone recommendations and feedback,
 - `/api/community` - profiles, discovery, publishing, reactions, and catalog reports.
 
-GearBook currently uses the seeded local development user. Production use requires adding
-authentication and replacing the local-user lookup before enabling collection endpoints.
+## Authentication
+
+The API supports email and password accounts: `POST /api/auth/signup`, `POST /api/auth/login`,
+`POST /api/auth/logout`, and `GET /api/auth/session`. Passwords are stored as bcrypt hashes and
+the session is a signed, `HttpOnly`, `SameSite=Lax` cookie valid for seven days. Sign-in and
+sign-up are rate limited per client address.
+
+- In development, requests without a session fall back to the seeded `local@tonelab.dev` user so
+  the app works before an account exists. Set `SEED_LOCAL_USER_PASSWORD` before `npm run db:seed`
+  if you also want to sign in as that user.
+- In production there is no fallback: unauthenticated requests receive `401`, and the API refuses
+  to start without a unique `SESSION_SECRET` of at least 32 characters.
+- Sessions are stateless, so signing out clears the cookie but does not revoke a copied token
+  before it expires. Server-side revocation is a follow-up if that matters for your deployment.
+
+Production also needs HTTPS (the cookie is marked `Secure`) and, behind a reverse proxy, a
+`trust proxy` setting so the rate limiter sees real client addresses.
 
 ## Main commands
 
@@ -63,6 +78,7 @@ npm run dev
 npm run lint
 npm run typecheck
 npm run test
+npm run test:e2e
 npm run build
 npm run clean
 npm run dev:kill-ports
@@ -70,6 +86,9 @@ npm run ports:kill
 npm run deps:check
 npm run deps:update
 ```
+
+`npm run test:e2e` runs Playwright with axe against the main routes in both themes. Install the
+browser once with `npx playwright install chromium`.
 
 `npm run ports:kill` stops only ToneLab web/API processes listening on ports `3000` and `4000`.
 It also stops the Docker Compose database container. Unrelated processes using the same ports are
@@ -110,12 +129,11 @@ and the Storybook build is included in CI as the shared component library grows.
 Current delivery priorities, in order:
 
 1. Start Docker Desktop, run migrations and seed data, and verify the local database end to end.
-2. Replace the seeded local user with real authentication and session-based authorization.
-3. Replace remaining dashboard placeholders with data from the API and RTK Query.
-4. Split `store/api.ts` and large React components into feature-oriented modules.
-5. Complete offline synchronization with IndexedDB and a mutation queue.
-6. Expand integration and E2E coverage for concurrent reordering, gear deletion, and community
+2. Add server-side session revocation, password reset, and email verification to the account flow.
+3. Split `store/api.ts` and large React components into feature-oriented modules.
+4. Finish offline synchronization: conflict handling, idempotency keys for replayed mutations, and
+   tests that exercise the Service Worker queue.
+5. Expand integration and E2E coverage for concurrent reordering, gear deletion, and community
    mutation errors.
-7. Extend Storybook and automated WCAG coverage before any broad AI-assisted features.
-8. Introduce a hosted AI assistant only after stable data, authentication, moderation, cost limits,
+6. Introduce a hosted AI assistant only after stable data, authentication, moderation, cost limits,
    and privacy rules are in place.

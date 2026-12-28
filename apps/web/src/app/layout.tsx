@@ -4,13 +4,16 @@ import "@fontsource-variable/space-grotesk";
 import "@fontsource-variable/jetbrains-mono";
 import "./globals.css";
 import type { Metadata, Viewport } from "next";
+import Script from "next/script";
 import type { ReactNode } from "react";
 import { AppShell } from "@/components/app-shell";
 import { I18nProvider } from "@/components/i18n-provider";
 import { ServiceWorkerRegistration } from "@/components/service-worker-registration";
 import { StoreProvider } from "@/components/store-provider";
-import { ThemeBootstrap } from "@/components/theme-bootstrap";
 import commonPl from "@/i18n/locales/pl/common.json";
+
+// Runs before first paint so a stored light theme never flashes the dark default.
+const themeInitScript = `(function(){try{var s=localStorage.getItem("tonelab-theme");var p=s==="dark"||s==="light"||s==="system"?s:"system";var t=p==="system"?(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"):p;document.documentElement.dataset.theme=t;document.documentElement.style.colorScheme=t;}catch(e){document.documentElement.dataset.theme="dark";}})();`;
 
 export const metadata: Metadata = {
   title: {
@@ -40,7 +43,9 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
   return (
     <html lang="pl" suppressHydrationWarning>
       <body>
-        <ThemeBootstrap />
+        <Script id="theme-init" strategy="beforeInteractive">
+          {themeInitScript}
+        </Script>
         <I18nProvider>
           <StoreProvider>
             <AppShell>{children}</AppShell>
